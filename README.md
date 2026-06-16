@@ -10,6 +10,6 @@ Questo è un progetto di esempio per imparare a contribuire con pull request.
 
 ## Caratteristiche
 
-- Sempolice da usare
+- Semplice da usare
 - Ben documentato
 - Aperto ai contributori
